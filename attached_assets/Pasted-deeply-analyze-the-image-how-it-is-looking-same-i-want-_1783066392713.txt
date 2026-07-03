@@ -1,0 +1,1059 @@
+deeply analyze the image how it is looking same i want design and ediable (what all tools need to design certificate add on Content Manager)
+
+Design Certificate (i have all canva design that i wan automatically certificate all editable [https://canva.link/e7w38t4nuzdfgc9]
+
+make full plan  and start building
+
+Build a world-class Canva-like Design Studio for Learnify AI.
+
+IMPORTANT:
+
+- Do not remove existing functionality.
+
+- Production-ready architecture.
+
+- Modern UI/UX.
+
+- Mobile + Tablet + Desktop responsive.
+
+- Fast performance.
+
+- Drag-and-drop editor.
+
+- Real-time autosave.
+
+- Multi-user collaboration ready.
+
+- Professional design system.
+
+====================================================
+
+PRODUCT NAME
+
+====================================================
+
+Learnify Design Studio Pro
+
+Tagline:
+
+Create. Design. Edit. Share. Print.
+
+====================================================
+
+CORE GOAL
+
+====================================================
+
+Create a complete graphic design platform similar to Canva with:
+
+• Certificate Designer
+
+• Social Media Designer
+
+• Presentation Designer
+
+• Resume Designer
+
+• Poster Designer
+
+• Banner Designer
+
+• Thumbnail Designer
+
+• Flyer Designer
+
+• Business Card Designer
+
+• Custom Canvas Designer
+
+Everything fully editable.
+
+====================================================
+
+DASHBOARD
+
+====================================================
+
+Sidebar:
+
+Home
+
+Projects
+
+Templates
+
+Brand Kit
+
+Certificates
+
+Uploads
+
+Elements
+
+Text
+
+Photos
+
+Videos
+
+Audio
+
+Shapes
+
+Icons
+
+Charts
+
+AI Tools
+
+Team
+
+Folders
+
+Trash
+
+Settings
+
+====================================================
+
+EDITOR
+
+====================================================
+
+Professional drag-and-drop editor.
+
+Features:
+
+Move
+
+Resize
+
+Rotate
+
+Duplicate
+
+Lock
+
+Unlock
+
+Group
+
+Ungroup
+
+Align
+
+Snap Guides
+
+Layers
+
+History
+
+Undo
+
+Redo
+
+Canvas Zoom:
+
+25%
+
+50%
+
+75%
+
+100%
+
+125%
+
+150%
+
+200%
+
+300%
+
+400%
+
+Rulers
+
+Guidelines
+
+Grid System
+
+====================================================
+
+TOP BAR
+
+====================================================
+
+File
+
+Edit
+
+View
+
+Insert
+
+Templates
+
+Brand Kit
+
+AI Tools
+
+Resize
+
+Share
+
+Export
+
+====================================================
+
+FILE MENU
+
+====================================================
+
+New Design
+
+Open Design
+
+Duplicate Design
+
+Save
+
+Save As
+
+Autosave
+
+Version History
+
+Restore Version
+
+Archive
+
+Delete
+
+Import
+
+Export
+
+====================================================
+
+PROJECT MANAGEMENT
+
+====================================================
+
+Create Project
+
+Folders
+
+Subfolders
+
+Tags
+
+Search
+
+Recent
+
+Favorites
+
+Archive
+
+Team Projects
+
+Shared Projects
+
+Project Analytics
+
+====================================================
+
+TEMPLATES SYSTEM
+
+====================================================
+
+Professional template marketplace.
+
+Categories:
+
+Certificates
+
+Resume
+
+Presentation
+
+Instagram
+
+YouTube
+
+LinkedIn
+
+Facebook
+
+Posters
+
+Flyers
+
+Business Cards
+
+Invitations
+
+Documents
+
+Course Covers
+
+Certificates
+
+Filters:
+
+Free
+
+Premium
+
+Popular
+
+Trending
+
+Newest
+
+Template Preview
+
+Use Template
+
+Duplicate Template
+
+Publish Template
+
+Sell Template
+
+====================================================
+
+CERTIFICATE DESIGNER
+
+====================================================
+
+Most advanced certificate builder.
+
+Editable:
+
+Student Name
+
+Course Name
+
+Certificate ID
+
+QR Code
+
+Issue Date
+
+Completion Date
+
+Signatures
+
+Logos
+
+Seals
+
+Badges
+
+Verification URL
+
+Dynamic Variables:
+
+{{student_name}}
+
+{{course_name}}
+
+{{certificate_id}}
+
+{{issue_date}}
+
+{{completion_date}}
+
+{{verification_link}}
+
+Features:
+
+Certificate Categories
+
+Certificate Templates
+
+Bulk Generation
+
+CSV Upload
+
+PDF Export
+
+Certificate Verification
+
+Certificate Analytics
+
+====================================================
+
+TEXT TOOL
+
+====================================================
+
+Text Box
+
+Heading
+
+Subheading
+
+Paragraph
+
+Curved Text
+
+Gradient Text
+
+3D Text
+
+Outline Text
+
+Shadow Text
+
+Animated Text
+
+Text Effects:
+
+Glow
+
+Emboss
+
+Neon
+
+Glass
+
+Metal
+
+Gold
+
+Silver
+
+Typography Controls:
+
+Font Family
+
+Font Size
+
+Font Weight
+
+Letter Spacing
+
+Line Height
+
+Opacity
+
+Color
+
+Gradient
+
+Shadow
+
+====================================================
+
+ELEMENTS LIBRARY
+
+====================================================
+
+Millions of elements.
+
+Categories:
+
+Shapes
+
+Lines
+
+Icons
+
+Illustrations
+
+Patterns
+
+Frames
+
+Mockups
+
+Stickers
+
+Badges
+
+Seals
+
+Certificate Decorations
+
+Arrows
+
+Education Icons
+
+Business Icons
+
+Technology Icons
+
+Animated Elements
+
+====================================================
+
+UPLOADS
+
+====================================================
+
+Upload:
+
+PNG
+
+JPG
+
+JPEG
+
+SVG
+
+WEBP
+
+GIF
+
+MP4
+
+MOV
+
+PDF
+
+PPTX
+
+DOCX
+
+Audio Files
+
+Folder Upload
+
+Bulk Upload
+
+Cloud Upload
+
+Google Drive
+
+Dropbox
+
+OneDrive
+
+====================================================
+
+BRAND KIT
+
+====================================================
+
+Brand Management System
+
+Brand Logos
+
+Brand Colors
+
+Brand Fonts
+
+Brand Assets
+
+Brand Guidelines
+
+Brand Templates
+
+Multiple Brand Kits
+
+Brand Lock
+
+Brand Sharing
+
+Brand Analytics
+
+====================================================
+
+AI TOOLS
+
+====================================================
+
+AI Image Generator
+
+AI Background Remover
+
+AI Logo Generator
+
+AI Thumbnail Generator
+
+AI Certificate Generator
+
+AI Resume Generator
+
+AI Poster Generator
+
+AI Presentation Generator
+
+AI Color Palette Generator
+
+AI Text Writer
+
+AI Copywriter
+
+AI Design Assistant
+
+AI Design Suggestions
+
+AI Layout Generator
+
+AI Upscaler
+
+AI Object Remover
+
+AI Image Extender
+
+AI Style Transfer
+
+====================================================
+
+PHOTO EDITOR
+
+====================================================
+
+Crop
+
+Resize
+
+Rotate
+
+Flip
+
+Filters
+
+Brightness
+
+Contrast
+
+Saturation
+
+Exposure
+
+Temperature
+
+Blur
+
+Sharpen
+
+Noise Reduction
+
+Background Remove
+
+Object Remove
+
+AI Enhance
+
+====================================================
+
+VIDEO EDITOR
+
+====================================================
+
+Timeline
+
+Trim
+
+Cut
+
+Merge
+
+Transitions
+
+Effects
+
+Captions
+
+Audio Controls
+
+Animations
+
+Export MP4
+
+Export GIF
+
+Export WEBM
+
+====================================================
+
+PRESENTATION BUILDER
+
+====================================================
+
+Slides
+
+Themes
+
+Animations
+
+Transitions
+
+Presenter Mode
+
+Export PPTX
+
+Export PDF
+
+Export Images
+
+====================================================
+
+SHARING SYSTEM
+
+====================================================
+
+Private
+
+Public
+
+Organization
+
+Invite Users
+
+Role Based Access
+
+Viewer
+
+Commenter
+
+Editor
+
+Admin
+
+Generate Share Link
+
+Expiry Links
+
+Password Protection
+
+====================================================
+
+COLLABORATION
+
+====================================================
+
+Real-Time Editing
+
+Live Cursor
+
+Comments
+
+Mentions
+
+Task Assignment
+
+Activity Feed
+
+Version Control
+
+====================================================
+
+PRINT SYSTEM
+
+====================================================
+
+Print Ready PDFs
+
+CMYK Support
+
+Bleed Settings
+
+Margins
+
+Crop Marks
+
+A4
+
+A3
+
+Letter
+
+Legal
+
+Custom Sizes
+
+====================================================
+
+EXPORT SYSTEM
+
+====================================================
+
+PNG
+
+JPG
+
+JPEG
+
+WEBP
+
+SVG
+
+PDF
+
+PPTX
+
+MP4
+
+GIF
+
+ZIP
+
+====================================================
+
+EXPORT QUALITY
+
+====================================================
+
+Low
+
+Medium
+
+High
+
+Ultra
+
+4K
+
+8K
+
+Custom Resolution
+
+Compression Controls
+
+File Size Estimator
+
+Transparent Background
+
+Watermark Options
+
+====================================================
+
+RESIZE TOOL
+
+====================================================
+
+One Click Resize
+
+Instagram
+
+LinkedIn
+
+YouTube
+
+Facebook
+
+Poster
+
+Certificate
+
+Resume
+
+Presentation
+
+Custom Size
+
+====================================================
+
+SAVE SYSTEM
+
+====================================================
+
+Auto Save
+
+Manual Save
+
+Cloud Save
+
+Local Save
+
+Version History
+
+Recovery
+
+Backups
+
+====================================================
+
+ADMIN PANEL
+
+====================================================
+
+Users
+
+Projects
+
+Templates
+
+Brand Kits
+
+Certificates
+
+Exports
+
+Storage
+
+Analytics
+
+Subscriptions
+
+Payments
+
+Revenue
+
+Support Tickets
+
+Roles
+
+Permissions
+
+====================================================
+
+SUBSCRIPTION PLANS
+
+====================================================
+
+Free
+
+Starter
+
+Pro
+
+Business
+
+Enterprise
+
+Usage Limits:
+
+Projects
+
+Storage
+
+Exports
+
+AI Credits
+
+Brand Kits
+
+Team Members
+
+====================================================
+
+ANALYTICS
+
+====================================================
+
+Projects Created
+
+Templates Used
+
+Downloads
+
+Exports
+
+Print Orders
+
+Certificate Issued
+
+Active Users
+
+Revenue
+
+Growth
+
+====================================================
+
+TECH STACK
+
+====================================================
+
+Next.js 15
+
+TypeScript
+
+TailwindCSS
+
+Shadcn UI
+
+Fabric.js / Konva.js
+
+Supabase
+
+PostgreSQL
+
+Redis
+
+Cloudinary
+
+Cashfree
+
+OpenRouter
+
+Vercel
+
+====================================================
+
+UI/UX
+
+====================================================
+
+Modern
+
+Premium
+
+Apple-level Design
+
+Canva-level Experience
+
+Smooth Animations
+
+Dark Mode
+
+Light Mode
+
+Accessibility Ready
+
+====================================================
+
+FINAL REQUIREMENT
+
+====================================================
+
+Build a complete Canva competitor with:
+
+- Certificate Designer
+
+- Brand Kit
+
+- Templates
+
+- Projects
+
+- Uploads
+
+- Text Editor
+
+- Elements Library
+
+- AI Design Tools
+
+- Video Editor
+
+- Presentation Builder
+
+- Team Collaboration
+
+- Share System
+
+- Print System
+
+- Export System
+
+- High Quality Rendering
+
+- SVG, PNG, JPG, PDF, PPTX, MP4, GIF exports
+
+- Transparent Background
+
+- 4K Export
+
+- Autosave
+
+- Enterprise-level scalability
+
+- Fully editable everything

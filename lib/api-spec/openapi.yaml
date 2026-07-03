@@ -10,6 +10,12 @@ servers:
 tags:
   - name: health
     description: Health operations
+  - name: templates
+    description: Certificate template operations
+  - name: projects
+    description: Design project operations
+  - name: certificates
+    description: Issued certificate operations
 paths:
   /healthz:
     get:
@@ -24,7 +30,231 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/HealthStatus"
+
+  /templates:
+    get:
+      operationId: listTemplates
+      tags: [templates]
+      summary: List certificate templates
+      responses:
+        "200":
+          description: List of templates
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/TemplateList"
+
+  /templates/{id}:
+    get:
+      operationId: getTemplate
+      tags: [templates]
+      summary: Get a template by id
+      parameters:
+        - $ref: "#/components/parameters/IdParam"
+      responses:
+        "200":
+          description: Template
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Template"
+        "404":
+          description: Not found
+
+  /projects:
+    get:
+      operationId: listProjects
+      tags: [projects]
+      summary: List design projects
+      responses:
+        "200":
+          description: List of projects
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ProjectList"
+    post:
+      operationId: createProject
+      tags: [projects]
+      summary: Create a design project
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ProjectInput"
+      responses:
+        "201":
+          description: Created
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Project"
+
+  /projects/{id}:
+    get:
+      operationId: getProject
+      tags: [projects]
+      summary: Get a project by id
+      parameters:
+        - $ref: "#/components/parameters/IdParam"
+      responses:
+        "200":
+          description: Project
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Project"
+        "404":
+          description: Not found
+    patch:
+      operationId: updateProject
+      tags: [projects]
+      summary: Update a project
+      parameters:
+        - $ref: "#/components/parameters/IdParam"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ProjectUpdate"
+      responses:
+        "200":
+          description: Updated project
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Project"
+        "404":
+          description: Not found
+    delete:
+      operationId: deleteProject
+      tags: [projects]
+      summary: Delete a project
+      parameters:
+        - $ref: "#/components/parameters/IdParam"
+      responses:
+        "204":
+          description: Deleted
+        "404":
+          description: Not found
+
+  /projects/{id}/duplicate:
+    post:
+      operationId: duplicateProject
+      tags: [projects]
+      summary: Duplicate a project
+      parameters:
+        - $ref: "#/components/parameters/IdParam"
+      responses:
+        "201":
+          description: Duplicated project
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Project"
+        "404":
+          description: Not found
+
+  /certificates:
+    get:
+      operationId: listCertificates
+      tags: [certificates]
+      summary: List issued certificates
+      parameters:
+        - name: projectId
+          in: query
+          required: false
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: List of certificates
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/CertificateList"
+    post:
+      operationId: issueCertificate
+      tags: [certificates]
+      summary: Issue a single certificate
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/CertificateInput"
+      responses:
+        "201":
+          description: Issued certificate
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Certificate"
+
+  /certificates/bulk:
+    post:
+      operationId: issueBulkCertificates
+      tags: [certificates]
+      summary: Issue multiple certificates from a batch of rows (e.g. CSV import)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/BulkCertificateInput"
+      responses:
+        "201":
+          description: Issued certificates
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/CertificateList"
+
+  /certificates/{id}:
+    delete:
+      operationId: deleteCertificate
+      tags: [certificates]
+      summary: Revoke/delete a certificate
+      parameters:
+        - $ref: "#/components/parameters/IdParam"
+      responses:
+        "204":
+          description: Deleted
+        "404":
+          description: Not found
+
+  /certificates/verify/{certificateCode}:
+    get:
+      operationId: verifyCertificate
+      tags: [certificates]
+      summary: Public lookup of a certificate by its human-readable certificate code
+      parameters:
+        - name: certificateCode
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Certificate found
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Certificate"
+        "404":
+          description: Not found
+
 components:
+  parameters:
+    IdParam:
+      name: id
+      in: path
+      required: true
+      schema:
+        type: integer
+
   schemas:
     HealthStatus:
       type: object
@@ -34,3 +264,156 @@ components:
       required:
         - status
 
+    Template:
+      type: object
+      required: [id, name, category, colorTheme, thumbnailUrl, canvasData, createdAt]
+      properties:
+        id:
+          type: integer
+        name:
+          type: string
+        category:
+          type: string
+        colorTheme:
+          type: string
+        thumbnailUrl:
+          type: string
+        canvasData:
+          type: string
+          description: JSON-stringified canvas definition (layers, shapes, text, variables)
+        createdAt:
+          type: string
+          format: date-time
+    TemplateList:
+      type: array
+      items:
+        $ref: "#/components/schemas/Template"
+
+    Project:
+      type: object
+      required: [id, name, templateId, canvasData, thumbnailUrl, createdAt, updatedAt]
+      properties:
+        id:
+          type: integer
+        name:
+          type: string
+        templateId:
+          type: ["integer", "null"]
+        canvasData:
+          type: string
+          description: JSON-stringified canvas state (layers, shapes, text, variables)
+        thumbnailUrl:
+          type: ["string", "null"]
+        createdAt:
+          type: string
+          format: date-time
+        updatedAt:
+          type: string
+          format: date-time
+    ProjectList:
+      type: array
+      items:
+        $ref: "#/components/schemas/Project"
+    ProjectInput:
+      type: object
+      required: [name, canvasData]
+      properties:
+        name:
+          type: string
+          minLength: 1
+        templateId:
+          type: ["integer", "null"]
+        canvasData:
+          type: string
+        thumbnailUrl:
+          type: ["string", "null"]
+    ProjectUpdate:
+      type: object
+      properties:
+        name:
+          type: string
+          minLength: 1
+        canvasData:
+          type: string
+        thumbnailUrl:
+          type: ["string", "null"]
+
+    Certificate:
+      type: object
+      required:
+        [
+          id,
+          certificateCode,
+          projectId,
+          studentName,
+          courseName,
+          issueDate,
+          completionDate,
+          verificationUrl,
+          status,
+          createdAt,
+        ]
+      properties:
+        id:
+          type: integer
+        certificateCode:
+          type: string
+        projectId:
+          type: integer
+        studentName:
+          type: string
+        courseName:
+          type: string
+        issueDate:
+          type: string
+          format: date-time
+        completionDate:
+          type: string
+        verificationUrl:
+          type: string
+        status:
+          type: string
+          enum: [issued, revoked]
+        createdAt:
+          type: string
+          format: date-time
+    CertificateList:
+      type: array
+      items:
+        $ref: "#/components/schemas/Certificate"
+    CertificateInput:
+      type: object
+      required: [projectId, studentName, courseName, completionDate]
+      properties:
+        projectId:
+          type: integer
+        studentName:
+          type: string
+          minLength: 1
+        courseName:
+          type: string
+          minLength: 1
+        completionDate:
+          type: string
+    BulkCertificateRow:
+      type: object
+      required: [studentName, courseName, completionDate]
+      properties:
+        studentName:
+          type: string
+          minLength: 1
+        courseName:
+          type: string
+          minLength: 1
+        completionDate:
+          type: string
+    BulkCertificateInput:
+      type: object
+      required: [projectId, rows]
+      properties:
+        projectId:
+          type: integer
+        rows:
+          type: array
+          items:
+            $ref: "#/components/schemas/BulkCertificateRow"

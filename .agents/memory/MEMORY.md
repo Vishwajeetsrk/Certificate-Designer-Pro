@@ -1,0 +1,1 @@
+- [OpenAPI/DB schema drift](openapi-db-schema-drift.md) — a field required in the OpenAPI response schema but missing from the Drizzle table causes 500s only at insert-response-parse time, not at request validation.

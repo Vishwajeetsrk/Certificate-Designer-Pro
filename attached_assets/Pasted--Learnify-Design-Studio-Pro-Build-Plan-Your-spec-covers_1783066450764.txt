@@ -1,0 +1,61 @@
+# Learnify Design Studio Pro — Build Plan
+
+Your spec covers a full Canva competitor (editor, video, presentations, AI tools, collaboration, print, admin, That's realistically months of work and tens of thousands of lines. I'll ship it in phases so you get working, polished value early instead of a half-finished mega-app.
+
+## Phase 1 — Certificate Designer MVP (this build)
+
+Ship the piece your uploads show: a fully editable certificate designer matching the Learnify AI style (navy/gold, purple, emerald, royal-blue variants).
+
+**Scope**
+
+- I have Own (auth + Postgres + storage) — required for projects, templates, autosave.
+- Dashboard shell with sidebar (Home, Projects, Templates, Certificates, Brand Kit, Uploads, Settings) — routes stubbed, Certificates fully built.
+- 4 certificate templates matching your uploaded designs (Navy/Gold, Emerald, Royal Purple, Royal Blue).
+- Konva.js canvas editor:
+  - Drag / resize / rotate / delete / duplicate / lock / layer order/ More
+  - Text: font family, size, weight, color, alignment, letter-spacing
+  - Images (logo, seal, signature, badge) with upload
+  - Shapes, lines, QR code element
+  - Undo/redo, zoom (25–400%), snap guides, rulers toggle
+- Dynamic variables: `{{student_name}}`, `{{course_name}}`, `{{certificate_id}}`, `{{issue_date}}`, `{{completion_date}}`, `{{verification_link}}` with live preview panel.
+- Bulk generation from CSV → ZIP of PDFs.
+- Single-cert PNG + PDF export (high-res).
+- Autosave to DB (debounced), version list (last 20).
+- Public verification page `/verify/:certId` with QR link.
+- Certificates table + storage bucket, RLS scoped to owner.
+
+**Design system**
+
+- Apple-grade, elegant. Deep navy + gold accent primary theme (matches your certs). Custom typography (Playfair Display + Inter). Semantic tokens in `src/styles.css`.
+
+## Phase 2 — Studio expansion (separate build)
+
+Posters, social, resume, business cards, flyers, thumbnails — reuses the Konva editor. Template marketplace UI. Brand Kit CRUD.
+
+## Phase 3 — AI Tools (separate build)
+
+AI certificate generator, background remover, image gen, copywrite
+
+## Phase 4 — Collaboration + Video/Presentation (separate builds)
+
+Realtime cursors/comments (Supabase realtime), presentation slides, video timeline.
+
+## Phase 5 — print (separate builds)
+
+ admin analytics, CMYK print export.
+
+## Technical notes
+
+- Stack stays TanStack Start + Tailwind v4 + shadcn (project template) — not Next.js. Everything else from your stack list maps cleanly.
+- Konva.js for canvas (better React integration than Fabric).
+- jsPDF + html-to-image for PDF/PNG export.
+- Existing home page and routing preserved; new routes added under `/studio/*`.
+
+## What I'll build now
+
+Phase 1 end-to-end. After you try it, tell me which Phase 2+ module to tackle next and I'll ship that in a focused build.
+
+Approve to start Phase 1.
+
+
+I have 30+ certificate templates (canva link + Image) {i want all editable} [how can i upload all and editable all the design
